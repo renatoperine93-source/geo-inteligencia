@@ -14,11 +14,11 @@ export const ContactSection = () => {
   const whatsappLink = `https://wa.me/55${phone}`;
   const vcardData = `BEGIN:VCARD
 VERSION:3.0
-N:Perini;Renato
-FN:Renato Perini
+N:Perine;Renato
+FN:Renato Perine
 TEL:+55${phone}
 EMAIL:${email}
-URL:https://renatoperini.com
+URL:https://renatoperine.com
 NOTE:Geographic Intelligence Specialist
 END:VCARD`;
 

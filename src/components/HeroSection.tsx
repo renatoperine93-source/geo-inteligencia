@@ -55,7 +55,7 @@ export const HeroSection = () => {
             transition={{ delay: 0.2 }}
             className="text-geo-green font-mono text-sm tracking-widest uppercase mb-6"
           >
-            Renato Perini
+            Renato Perine
           </motion.p>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
