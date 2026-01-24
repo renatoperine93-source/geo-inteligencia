@@ -61,7 +61,7 @@ export const AboutSection = () => {
               transition={{ delay: 0.3 }}
               className="text-3xl md:text-4xl font-bold mt-4 mb-6"
             >
-              Renato <span className="text-gradient">Perini</span>
+              Renato <span className="text-gradient">Perine</span>
             </motion.h2>
 
             <motion.p

@@ -24,7 +24,7 @@ const translations: Record<Language, Record<string, string>> = {
     
     // About
     'about.title': 'Quem Sou Eu',
-    'about.description': 'Sou Renato Perini, formado em Gestão Ambiental com especialização em geoprocessamento e análises espaciais. Minha experiência acadêmica inclui gestão territorial ambiental, com destaque para o desenvolvimento do Plano de Gestão Ambiental Territorial da Bacia do Rio Doce (MG–ES), relacionado ao desastre de Mariana.',
+    'about.description': 'Sou Renato Perine, formado em Gestão Ambiental com especialização em geoprocessamento e análises espaciais. Minha experiência acadêmica inclui gestão territorial ambiental, com destaque para o desenvolvimento do Plano de Gestão Ambiental Territorial da Bacia do Rio Doce (MG–ES), relacionado ao desastre de Mariana.',
     'about.experience': 'Possuo inglês intermediário, aprimorado durante intercâmbio de idiomas em Los Angeles, CA. Minha atuação não se restringe apenas ao meio ambiente — trabalho com análises espaciais aplicadas a diversos temas: urbano, ambiental, infraestrutura, risco e sociedade.',
     'about.focus': 'Foco em transformar dados geográficos em inteligência para tomada de decisão.',
     
@@ -103,7 +103,7 @@ const translations: Record<Language, Record<string, string>> = {
     
     // About
     'about.title': 'About Me',
-    'about.description': 'I am Renato Perini, graduated in Environmental Management with specialization in geoprocessing and spatial analysis. My academic experience includes environmental territorial management, highlighting the development of the Environmental Territorial Management Plan for the Rio Doce Basin (MG–ES), related to the Mariana disaster.',
+    'about.description': 'I am Renato Perine, graduated in Environmental Management with specialization in geoprocessing and spatial analysis. My academic experience includes environmental territorial management, highlighting the development of the Environmental Territorial Management Plan for the Rio Doce Basin (MG–ES), related to the Mariana disaster.',
     'about.experience': 'I have intermediate English skills, enhanced during a language exchange in Los Angeles, CA. My work is not restricted to environmental issues — I work with spatial analysis applied to various themes: urban, environmental, infrastructure, risk, and society.',
     'about.focus': 'Focused on transforming geographic data into intelligence for decision-making.',
     

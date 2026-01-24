@@ -50,7 +50,7 @@ export const Header = () => {
           <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-geo-purple to-geo-green flex items-center justify-center">
             <MapPin className="w-5 h-5 text-primary-foreground" />
           </div>
-          <span className="font-semibold text-lg hidden sm:block">Renato Perini</span>
+          <span className="font-semibold text-lg hidden sm:block">Renato Perine</span>
         </motion.a>
 
         {/* Desktop Navigation */}
