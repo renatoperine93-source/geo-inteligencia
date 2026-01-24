@@ -2,8 +2,8 @@ import { useState, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { MapCard } from './MapCard';
-import mapDensidade from '@/assets/map-densidade.jpg';
-import mapDeclividade from '@/assets/map-declividade.jpg';
+import mapDensidade from '@/assets/map-densidade.png';
+import mapDeclividade from '@/assets/map-declividade.png';
 
 type Category = 'all' | 'location' | 'thematic' | 'analytical' | 'artistic';
 
