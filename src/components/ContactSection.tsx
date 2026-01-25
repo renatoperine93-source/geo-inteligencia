@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Mail, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 export const ContactSection = () => {
@@ -9,6 +9,8 @@ export const ContactSection = () => {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   const email = 'renatoperine93@gmail.com';
+  const phone = '11974988336';
+  const whatsappLink = `https://wa.me/55${phone}`;
 
   return (
     <section id="contact" className="section-padding relative" ref={ref}>
@@ -35,7 +37,7 @@ export const ContactSection = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.2 }}
-          className="flex flex-col items-center max-w-xl mx-auto"
+          className="flex flex-col items-center max-w-xl mx-auto space-y-4"
         >
           {/* Email Contact */}
           <motion.a
@@ -50,6 +52,24 @@ export const ContactSection = () => {
             <div className="text-left">
               <p className="text-sm text-muted-foreground">{t('contact.email')}</p>
               <p className="font-medium text-foreground">{email}</p>
+            </div>
+          </motion.a>
+
+          {/* WhatsApp Contact */}
+          <motion.a
+            href={whatsappLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileHover={{ scale: 1.02, x: 8 }}
+            whileTap={{ scale: 0.98 }}
+            className="card-elevated p-6 flex items-center gap-4 hover-lift group w-full max-w-md"
+          >
+            <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-geo-green to-geo-green-dark flex items-center justify-center group-hover:scale-110 transition-transform">
+              <Phone className="w-6 h-6 text-primary-foreground" />
+            </div>
+            <div className="text-left">
+              <p className="text-sm text-muted-foreground">{t('contact.phone')}</p>
+              <p className="font-medium text-foreground">+55 11 97498-8336</p>
             </div>
           </motion.a>
 
