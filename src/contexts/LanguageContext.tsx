@@ -24,9 +24,9 @@ const translations: Record<Language, Record<string, string>> = {
     
     // About
     'about.title': 'Quem Sou Eu',
-    'about.description': 'Sou Renato Perine, formado em Gestão Ambiental com especialização em geoprocessamento e análises espaciais. Minha experiência acadêmica inclui gestão territorial ambiental, com destaque para o desenvolvimento do Plano de Gestão Ambiental Territorial da Bacia do Rio Doce (MG–ES), relacionado ao desastre de Mariana.',
-    'about.experience': 'Possuo inglês intermediário, aprimorado durante intercâmbio de idiomas em Los Angeles, CA. Minha atuação não se restringe apenas ao meio ambiente — trabalho com análises espaciais aplicadas a diversos temas: urbano, ambiental, infraestrutura, risco e sociedade.',
-    'about.focus': 'Foco em transformar dados geográficos em inteligência para tomada de decisão.',
+    'about.description': 'Sou Renato Perine, formado em Gestão Ambiental, com atuação em geoprocessamento e análises espaciais voltadas à leitura e interpretação de dados ambientais e territoriais, com foco em suporte técnico, planejamento e estudos ambientais.',
+    'about.experience': 'Ofereço apoio técnico para consultorias ambientais e advogados, fornecendo subsídios cartográficos e análises espaciais para peças, estudos e laudos na esfera do Direito Ambiental — sem atuação como perito judicial.',
+    'about.focus': 'Português (nativo) | Inglês intermediário — intercâmbio de idiomas em Los Angeles (EUA).',
     
     // Portfolio
     'portfolio.title': 'Portfólio de Mapas',
@@ -103,9 +103,9 @@ const translations: Record<Language, Record<string, string>> = {
     
     // About
     'about.title': 'About Me',
-    'about.description': 'I am Renato Perine, graduated in Environmental Management with specialization in geoprocessing and spatial analysis. My academic experience includes environmental territorial management, highlighting the development of the Environmental Territorial Management Plan for the Rio Doce Basin (MG–ES), related to the Mariana disaster.',
-    'about.experience': 'I have intermediate English skills, enhanced during a language exchange in Los Angeles, CA. My work is not restricted to environmental issues — I work with spatial analysis applied to various themes: urban, environmental, infrastructure, risk, and society.',
-    'about.focus': 'Focused on transforming geographic data into intelligence for decision-making.',
+    'about.description': 'I am Renato Perine, graduated in Environmental Management, working with geoprocessing and spatial analysis focused on reading and interpreting environmental and territorial data, with emphasis on technical support, planning, and environmental studies.',
+    'about.experience': 'I provide technical support for environmental consultancies and lawyers, delivering cartographic resources and spatial analyses for documents, studies, and reports in Environmental Law — without acting as a judicial expert.',
+    'about.focus': 'Portuguese (native) | Intermediate English — language exchange in Los Angeles (USA).',
     
     // Portfolio
     'portfolio.title': 'Map Portfolio',
