@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { ChevronDown, Globe2, Layers, Map } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
-import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const HeroSection = () => {
   const { t } = useLanguage();
@@ -50,24 +49,6 @@ export const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          {/* Profile Photo - Square with rounded corners */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.1, duration: 0.6 }}
-            className="mb-8 flex justify-center"
-          >
-            <div className="relative">
-              <div className="w-52 h-52 md:w-72 md:h-72 lg:w-80 lg:h-80 rounded-2xl overflow-hidden border-4 border-geo-purple/30 shadow-2xl shadow-geo-purple/30">
-                <img 
-                  src={profilePhoto} 
-                  alt="Renato Perine" 
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-geo-purple/20 to-transparent pointer-events-none" />
-            </div>
-          </motion.div>
 
           <motion.p
             initial={{ opacity: 0 }}
