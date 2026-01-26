@@ -4,6 +4,7 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import { MapCard } from './MapCard';
 import mapDensidade from '@/assets/map-densidade.png';
 import mapDeclividade from '@/assets/map-declividade.png';
+import mapWales from '@/assets/map-wales.png';
 
 type Category = 'all' | 'location' | 'thematic' | 'analytical' | 'artistic';
 
@@ -43,6 +44,17 @@ export const PortfolioSection = () => {
       data: t('map2.data'),
       analysis: t('map2.analysis'),
       application: t('map2.application'),
+    },
+    {
+      id: 3,
+      image: mapWales,
+      title: t('map3.title'),
+      category: 'artistic' as Category,
+      categoryLabel: t('portfolio.artistic'),
+      objective: t('map3.objective'),
+      data: t('map3.data'),
+      analysis: t('map3.analysis'),
+      application: t('map3.application'),
     },
   ];
 

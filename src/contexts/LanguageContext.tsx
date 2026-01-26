@@ -51,6 +51,12 @@ const translations: Record<Language, Record<string, string>> = {
     'map2.title': 'Análise de Declividade - SC-112',
     'map2.objective': 'Avaliar declividade do terreno em área de deslizamento na rodovia SC-112, km 256.',
     'map2.data': 'Copernicus Topographic DEM, Bandas Sentinel-2 (RGB e banda 8A – NIR).',
+    
+    'map3.title': 'Mapa do Relevo do País de Gales',
+    'map3.objective': 'Representação artística do relevo galês, com significado pessoal ligado à minha conexão com a cultura e paisagem do País de Gales.',
+    'map3.data': 'Modelo Digital de Elevação (DEM) com paleta de cores artística.',
+    'map3.analysis': 'Visualização hipsométrica estilizada para fins artísticos e ilustrativos.',
+    'map3.application': 'Arte cartográfica, decoração, conexão cultural pessoal.',
     'map2.analysis': 'Processamento de MDE para cálculo de declividade e identificação de áreas de risco.',
     'map2.application': 'Risco geotécnico, infraestrutura viária, prevenção de desastres.',
     
@@ -132,6 +138,12 @@ const translations: Record<Language, Record<string, string>> = {
     'map2.data': 'Copernicus Topographic DEM, Sentinel-2 Bands (RGB and band 8A – NIR).',
     'map2.analysis': 'DEM processing for slope calculation and risk area identification.',
     'map2.application': 'Geotechnical risk, road infrastructure, disaster prevention.',
+    
+    'map3.title': 'Relief Map of Wales',
+    'map3.objective': 'Artistic representation of Welsh relief, with personal meaning tied to my connection with Welsh culture and landscape.',
+    'map3.data': 'Digital Elevation Model (DEM) with artistic color palette.',
+    'map3.analysis': 'Stylized hypsometric visualization for artistic and illustrative purposes.',
+    'map3.application': 'Cartographic art, decoration, personal cultural connection.',
     
     // Data Sources
     'data.title': 'Data Sources',
