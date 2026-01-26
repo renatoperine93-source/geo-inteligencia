@@ -3,7 +3,6 @@ import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { GraduationCap, Globe, Target, MapPin, Scale } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
-import profilePhoto from '@/assets/profile-photo.jpg';
 
 export const AboutSection = () => {
   const { t } = useLanguage();
@@ -47,25 +46,6 @@ export const AboutSection = () => {
         >
           {/* Left Content */}
           <div>
-            {/* Profile Photo */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={isInView ? { opacity: 1, scale: 1 } : {}}
-              transition={{ delay: 0.1 }}
-              className="mb-6 flex justify-center lg:justify-start"
-            >
-              <div className="relative">
-                <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-geo-purple/30 shadow-lg shadow-geo-purple/20">
-                  <img 
-                    src={profilePhoto} 
-                    alt="Renato Perine" 
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-geo-purple/20 to-transparent pointer-events-none" />
-              </div>
-            </motion.div>
-
             <motion.span
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : {}}

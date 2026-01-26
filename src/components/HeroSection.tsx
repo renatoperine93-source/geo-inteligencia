@@ -58,7 +58,7 @@ export const HeroSection = () => {
             className="mb-8 flex justify-center"
           >
             <div className="relative">
-              <div className="w-40 h-40 md:w-52 md:h-52 rounded-2xl overflow-hidden border-4 border-geo-purple/30 shadow-xl shadow-geo-purple/20">
+              <div className="w-52 h-52 md:w-72 md:h-72 lg:w-80 lg:h-80 rounded-2xl overflow-hidden border-4 border-geo-purple/30 shadow-2xl shadow-geo-purple/30">
                 <img 
                   src={profilePhoto} 
                   alt="Renato Perine" 
